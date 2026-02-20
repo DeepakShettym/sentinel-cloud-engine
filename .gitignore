@@ -1,0 +1,24 @@
+# --- C++ Build Artifacts ---
+build/
+bin/
+*.o
+*.a
+*.out
+sentinel_engine
+
+# --- Terraform & AWS Secrets ---
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+.terraform.lock.hcl
+sentinel-key*
+*.pem
+
+# --- Python ---
+__pycache__/
+*.pyc
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
